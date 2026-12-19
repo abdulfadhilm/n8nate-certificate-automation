@@ -46,7 +46,7 @@ def main():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     check("## Project Structure" in readme, "Project tree is missing", errors)
     check("## Tech Stack" in readme, "Tech Stack section is missing", errors)
-    check("## Repository" not in readme and "github.com/abdulfadhil/" not in readme,
+    check("## Repository" not in readme and "github.com/abdulfadhilm/" not in readme,
           "README should not link back to its own repository", errors)
     check("N8NATE Certificate Automation/" in readme, "Project folder name is inconsistent", errors)
 
